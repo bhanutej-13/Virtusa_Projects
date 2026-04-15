@@ -1,0 +1,84 @@
+Key Tasks
+
+● Find top-selling products
+
+==> ORDER BY NAME 
+
+SQL> select p.name ,sum(o.quantity) as no_of_items_sold from order_items o join products p on o.product_id = p.product_id group by p.name order by no_of_items_sold desc;
+
+NAME                 NO_OF_ITEMS_SOLD
+-------------------- ----------------
+Book                                9
+Table                               3
+Keyboard                            1
+Football                            1
+Laptop                              1
+Mouse                               1
+
+6 rows selected.
+
+
+==> ORDER BY CATEGORY
+
+SQL> select p.category ,sum(o.quantity) as no_of_items_sold from order_items o join products p on o.product_id = p.product_id group by p.category order by no_of_items_sold desc;
+
+CATEGORY             NO_OF_ITEMS_SOLD
+-------------------- ----------------
+Stationery                          9
+Electronics                         3
+Furniture                           3
+Sports                              1
+
+
+
+
+● Identify most valuable customers
+
+SQL> select c.name,sum(p.price*oi.quantity) as money_spent from customers c join orders o on c.customer_id=o.customer_id join order_items oi on o.order_id=oi.order_id join products p on oi.product_id=p.product_id group by c.name order by money_spent desc;
+
+NAME                 MONEY_SPENT
+-------------------- -----------
+Bhanu Tej                  61150
+Kavya                       8000
+Aditya                      6700
+Ashish                      4000
+
+
+
+
+● Monthly revenue calculation
+
+SQL> alter table orders rename column "date" to order_date;
+
+
+SQL> select to_char(o.order_date,'yyyy-mm') as month,sum(p.price*oi.quantity) as monthly_revenue from orders o join order_items oi on o.order_id=oi.order_id join products p on oi.product_id=p.product_id group by to_char(o.order_date,'yyyy-mm') order by month;
+
+MONTH   MONTHLY_REVENUE
+------- ---------------
+2026-04           79850
+
+
+
+
+● Category-wise sales analysis
+
+SQL> select p.category,sum(oi.quantity) as items_sold,sum(p.price*oi.quantity) as revenue from order_items oi join products p on oi.product_id=p.product_id group by p.category order by revenue desc;
+
+CATEGORY             ITEMS_SOLD    REVENUE
+-------------------- ---------- ----------
+Electronics                   3      61150
+Furniture                     3       9000
+Stationery                    9       9000
+Sports                        1        700
+
+
+
+
+● Detect inactive customers
+
+
+SQL> select c.customer_id,c.name from customers c left join orders o on c.customer_id=o.customer_id where o.order_id is null;
+
+no rows selected
+
+

@@ -1,0 +1,41 @@
+SQL> create table Order_Items (order_id int references orders(order_id), product_id int references products(product_id),quantity number);
+
+Table created.
+
+
+SQL> insert into Order_Items values (1,101,1);
+
+1 row created.
+
+SQL> insert into Order_Items values (2,104,2);
+
+1 row created.
+
+SQL> insert into Order_Items values (3,102,4);
+
+1 row created.
+
+SQL> insert into Order_Items values (4,102,5);
+
+1 row created.
+
+SQL> insert into Order_Items values (4,104,1);
+
+1 row created.
+
+SQL> insert into Order_Items values (2,105,1);
+
+1 row created.
+
+SQL> select * from order_items;
+
+  ORDER_ID PRODUCT_ID   QUANTITY
+---------- ---------- ----------
+         1        101          1
+         2        104          2
+         3        102          4
+         4        102          5
+         4        104          1
+         2        105          1
+
+6 rows selected.

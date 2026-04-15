@@ -1,0 +1,29 @@
+SQL> create table orders (order_id int primary key,customer_id int references customers(customer_id),date date)
+
+Table created.
+
+SQL> insert into Orders values (1,1,to_date('10-04-2026','dd-mm-yyyy'));
+
+1 row created.
+
+SQL> insert into Orders values (2,4,to_date('15-04-2026','dd-mm-yyyy'));
+
+1 row created.
+
+SQL> insert into Orders values (3,2,to_date('23-04-2026','dd-mm-yyyy'));
+
+1 row created.
+
+SQL> insert into Orders values (4,3,to_date('25-04-2026','dd-mm-yyyy'));
+
+1 row created.
+
+
+SQL> select * from orders;
+
+  ORDER_ID CUSTOMER_ID date
+---------- ----------- ---------
+         1           1 10-APR-26
+         2           4 15-APR-26
+         3           2 23-APR-26
+         4           3 25-APR-26

@@ -1,0 +1,75 @@
+SQL> desc customers;
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ CUSTOMER_ID                               NOT NULL NUMBER(38)
+ NAME                                               VARCHAR2(100)
+ CITY                                               VARCHAR2(100)
+
+SQL> desc products;
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ PRODUCT_ID                                NOT NULL NUMBER(38)
+ NAME                                               VARCHAR2(100)
+ CATEGORY                                           VARCHAR2(100)
+ PRICE                                              NUMBER(38)
+
+SQL> desc orders;
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ ORDER_ID                                  NOT NULL NUMBER(38)
+ CUSTOMER_ID                                        NUMBER(38)
+ date                                               DATE
+
+SQL> desc order_items;
+ Name                                      Null?    Type
+ ----------------------------------------- -------- ----------------------------
+ ORDER_ID                                           NUMBER(38)
+ PRODUCT_ID                                         NUMBER(38)
+ QUANTITY                                           NUMBER
+
+
+==========================================================================================
+
+SQL> select * from customers;
+
+CUSTOMER_ID NAME                 CITY
+----------- -------------------- --------------------
+          1 Bhanu Tej            Warangal
+          2 Ashish               Nizamabad
+          3 Kavya                Karimnagar
+          4 Aditya               Khammam
+
+SQL> select * from products;
+
+PRODUCT_ID NAME                 CATEGORY                  PRICE
+---------- -------------------- -------------------- ----------
+       101 Laptop               Electronics               60000
+       102 Book                 Stationery                 1000
+       103 Shirt                Fashion                     500
+       104 Table                Furniture                  3000
+       105 Football             Sports                      700
+
+
+SQL> select * from orders;
+
+  ORDER_ID CUSTOMER_ID date
+---------- ----------- ---------
+         1           1 10-APR-26
+         2           4 15-APR-26
+         3           2 23-APR-26
+         4           3 25-APR-26
+
+
+
+SQL> select * from order_items;
+
+  ORDER_ID PRODUCT_ID   QUANTITY
+---------- ---------- ----------
+         1        101          1
+         2        104          2
+         3        102          4
+         4        102          5
+         4        104          1
+         2        105          1
+
+6 rows selected.

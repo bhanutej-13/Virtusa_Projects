@@ -1,0 +1,40 @@
+SQL> create table Products (product_id int, name varchar(100), category varchar(100),price int);
+
+Table created.
+
+SQL> insert into products values (101,'Laptop','Electronics',60000);
+
+1 row created.
+
+SQL> insert into products values (102,'Book','Stationery',1000);
+
+1 row created.
+
+SQL> insert into Products values (103, 'Shirt', 'Fashion', 500);
+
+1 row created.
+
+SQL> insert into Products values (104, 'Table', 'Furniture',3000);
+
+1 row created.
+
+SQL> insert into Products values (105, 'Football', 'Sports',700);
+
+1 row created.
+
+
+SQL> column name format a20
+SQL> column category format a15
+SQL> select * from products;
+
+PRODUCT_ID NAME                 CATEGORY             PRICE
+---------- -------------------- --------------- ----------
+       101 Laptop               Electronics          60000
+       102 Book                 Stationery            1000
+       103 Shirt                Fashion                500
+       104 Table                Furniture             3000
+       105 Football             Sports                 700
+
+SQL> alter table products add constraint pk_products primary key (product_id);
+
+Table altered.
