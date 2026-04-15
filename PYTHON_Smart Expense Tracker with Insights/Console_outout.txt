@@ -1,0 +1,186 @@
+===================================
+     SMART EXPENSE TRACKER
+===================================
+1. Add Expense
+2. View Expenses
+3. Delete Expense
+4. Monthly Summary
+5. Category Breakdown
+6. Highest Spending Category
+7. Show Pie Chart
+8. Exit
+===================================
+Enter your choice: 2
+
+Expenses:
+
+1. 2026-04-03 | Food | ₹100.00 | Chicken Fried Rice
+2. 2026-04-03 | Education | ₹460.00 | Core Java Book
+3. 2026-04-04 | Transport | ₹40.00 | Bus fare to college
+4. 2026-04-04 | Food | ₹60.00 | Evening snacks at canteen
+5. 2026-04-05 | Utilities | ₹199.00 | Mobile data recharge
+6. 2026-04-05 | Sports | ₹150.00 | Badminton court fee
+
+===================================
+     SMART EXPENSE TRACKER
+===================================
+1. Add Expense
+2. View Expenses
+3. Delete Expense
+4. Monthly Summary
+5. Category Breakdown
+6. Highest Spending Category
+7. Show Pie Chart
+8. Exit
+===================================
+Enter your choice: 1
+Date (YYYY-MM-DD): 2026
+Invalid input format.
+
+===================================
+     SMART EXPENSE TRACKER
+===================================
+1. Add Expense
+2. View Expenses
+3. Delete Expense
+4. Monthly Summary
+5. Category Breakdown
+6. Highest Spending Category
+7. Show Pie Chart
+8. Exit
+===================================
+Enter your choice: 1   
+Date (YYYY-MM-DD): 2026-04-06
+Category: Shopping
+Amount: 500
+Description: Black Shirt
+Expense added successfully.
+
+===================================
+     SMART EXPENSE TRACKER
+===================================
+1. Add Expense
+2. View Expenses
+3. Delete Expense
+4. Monthly Summary
+5. Category Breakdown
+6. Highest Spending Category
+7. Show Pie Chart
+8. Exit
+===================================
+Enter your choice: 2
+
+Expenses:
+
+1. 2026-04-03 | Food | ₹100.00 | Chicken Fried Rice
+2. 2026-04-03 | Education | ₹460.00 | Core Java Book
+3. 2026-04-04 | Transport | ₹40.00 | Bus fare to college
+4. 2026-04-04 | Food | ₹60.00 | Evening snacks at canteen
+5. 2026-04-05 | Utilities | ₹199.00 | Mobile data recharge
+6. 2026-04-05 | Sports | ₹150.00 | Badminton court fee
+7. 2026-04-06 | Shopping | ₹500.00 | Black Shirt
+
+===================================
+     SMART EXPENSE TRACKER
+===================================
+1. Add Expense
+2. View Expenses
+3. Delete Expense
+4. Monthly Summary
+5. Category Breakdown
+6. Highest Spending Category
+7. Show Pie Chart
+8. Exit
+===================================
+Enter your choice: 4
+Enter month: 04
+Enter year: 2026
+
+Monthly Summary:
+Total Spending : 1509.0
+Average Expense: 215.57
+Transactions   : 7
+
+===================================
+     SMART EXPENSE TRACKER
+===================================
+1. Add Expense
+2. View Expenses
+3. Delete Expense
+4. Monthly Summary
+5. Category Breakdown
+6. Highest Spending Category
+7. Show Pie Chart
+8. Exit
+===================================
+Enter your choice: 5
+
+Category Breakdown
+Food : 160.0
+Education : 460.0
+Transport : 40.0
+Utilities : 199.0
+Sports : 150.0
+Shopping : 500.0
+
+===================================
+     SMART EXPENSE TRACKER
+===================================
+1. Add Expense
+2. View Expenses
+3. Delete Expense
+4. Monthly Summary
+5. Category Breakdown
+6. Highest Spending Category
+7. Show Pie Chart
+8. Exit
+===================================
+Enter your choice: 6
+
+Category Breakdown
+Food : 160.0
+Education : 460.0
+Transport : 40.0
+Utilities : 199.0
+Sports : 150.0
+Shopping : 500.0
+
+Highest Spending Category
+Shopping : 500.0
+
+===================================
+     SMART EXPENSE TRACKER
+===================================
+1. Add Expense
+2. View Expenses
+3. Delete Expense
+4. Monthly Summary
+5. Category Breakdown
+6. Highest Spending Category
+7. Show Pie Chart
+8. Exit
+===================================
+Enter your choice: 7
+
+Category Breakdown
+Food : 160.0
+Education : 460.0
+Transport : 40.0
+Utilities : 199.0
+Sports : 150.0
+Shopping : 500.0
+
+===================================
+     SMART EXPENSE TRACKER
+===================================
+1. Add Expense
+2. View Expenses
+3. Delete Expense
+4. Monthly Summary
+5. Category Breakdown
+6. Highest Spending Category
+7. Show Pie Chart
+8. Exit
+===================================
+Enter your choice: 8
+Thank you for using Smart Expense Tracker

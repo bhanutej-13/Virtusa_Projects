@@ -1,0 +1,195 @@
+Microsoft Windows [Version 10.0.26200.8117]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Pailla Bhanu Tej>mysql -u root -p
+Enter password: ********
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 23
+Server version: 8.0.45 MySQL Community Server - GPL
+
+Copyright (c) 2000, 2026, Oracle and/or its affiliates.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+mysql> use lms_db;
+Database changed
+mysql> shot tables;
+ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'shot tables' at line 1
+mysql> show tables;
++------------------+
+| Tables_in_lms_db |
++------------------+
+| books            |
+| transactions     |
+| users            |
++------------------+
+3 rows in set (0.01 sec)
+
+mysql> select * from books;
+Empty set (0.00 sec)
+
+mysql> insert into books values (1, 'Database Management Systems', 'Raghu Ramakrishnan', false);
+Query OK, 1 row affected (0.02 sec)
+
+mysql> insert into books values (2, 'Python Crash Course', 'Eric Matthes', false);
+Query OK, 1 row affected (0.01 sec)
+
+mysql> insert into books values (3, 'Introduction To Algorithms', 'Thomas Cormen', false);
+Query OK, 1 row affected (0.01 sec)
+
+mysql> insert into books values (4, 'Operating System Concepts', 'Abraham Silberschatz', false);
+Query OK, 1 row affected (0.01 sec)
+
+mysql> insert into books values (5, 'Computer Networks', 'Andrew Tanenbaum', false);
+Query OK, 1 row affected (0.01 sec)
+
+mysql> insert into books values (6, 'Artificial Intelligence A Modern Approach', 'Stuart Russell', false);
+Query OK, 1 row affected (0.01 sec)
+
+mysql> insert into books values (7, 'Deep Learning', 'Ian Goodfellow', false);
+Query OK, 1 row affected (0.01 sec)
+
+mysql> insert into books values (8, 'Clean Code', 'Robert Martin', false);
+Query OK, 1 row affected (0.01 sec)
+
+mysql> insert into books values (9, 'Java The Complete Reference', 'Herbert Schildt', false);
+Query OK, 1 row affected (0.01 sec)
+
+mysql> insert into books values (10, 'Data Structures Using C', 'Reema Thareja', false);
+Query OK, 1 row affected (0.01 sec)
+
+mysql> insert into books values (11, 'Python Programming Using Problem Solving Approach', 'Reema Thareja', false);
+Query OK, 1 row affected (0.01 sec)
+
+mysql> select * from books;
++---------+---------------------------------------------------+----------------------+--------+
+| book_id | book_title                                        | author               | issued |
++---------+---------------------------------------------------+----------------------+--------+
+|       1 | Database Management Systems                       | Raghu Ramakrishnan   |      0 |
+|       2 | Python Crash Course                               | Eric Matthes         |      0 |
+|       3 | Introduction To Algorithms                        | Thomas Cormen        |      0 |
+|       4 | Operating System Concepts                         | Abraham Silberschatz |      0 |
+|       5 | Computer Networks                                 | Andrew Tanenbaum     |      0 |
+|       6 | Artificial Intelligence A Modern Approach         | Stuart Russell       |      0 |
+|       7 | Deep Learning                                     | Ian Goodfellow       |      0 |
+|       8 | Clean Code                                        | Robert Martin        |      0 |
+|       9 | Java The Complete Reference                       | Herbert Schildt      |      0 |
+|      10 | Data Structures Using C                           | Reema Thareja        |      0 |
+|      11 | Python Programming Using Problem Solving Approach | Reema Thareja        |      0 |
++---------+---------------------------------------------------+----------------------+--------+
+11 rows in set (0.00 sec)
+
+mysql> insert into users values (101, 'Bhanu');
+Query OK, 1 row affected (0.01 sec)
+
+mysql> insert into users values (102, 'Tej');
+Query OK, 1 row affected (0.00 sec)
+
+mysql> insert into users values (103, 'Ashish');
+Query OK, 1 row affected (0.00 sec)
+
+mysql> insert into users values (104, 'Krishna');
+Query OK, 1 row affected (0.00 sec)
+
+mysql> select * from users;
++---------+-----------+
+| user_id | user_name |
++---------+-----------+
+|     101 | Bhanu     |
+|     102 | Tej       |
+|     103 | Ashish    |
+|     104 | Krishna   |
++---------+-----------+
+4 rows in set (0.00 sec)
+
+mysql>  desc users;
++-----------+--------------+------+-----+---------+-------+
+| Field     | Type         | Null | Key | Default | Extra |
++-----------+--------------+------+-----+---------+-------+
+| user_id   | int          | NO   | PRI | NULL    |       |
+| user_name | varchar(100) | NO   |     | NULL    |       |
++-----------+--------------+------+-----+---------+-------+
+2 rows in set (0.01 sec)
+
+mysql>  desc books;
++------------+--------------+------+-----+---------+-------+
+| Field      | Type         | Null | Key | Default | Extra |
++------------+--------------+------+-----+---------+-------+
+| book_id    | int          | NO   | PRI | NULL    |       |
+| book_title | varchar(100) | NO   |     | NULL    |       |
+| author     | varchar(100) | NO   |     | NULL    |       |
+| issued     | tinyint(1)   | YES  |     | 0       |       |
++------------+--------------+------+-----+---------+-------+
+4 rows in set (0.00 sec)
+
+mysql>  desc transactions;
++----------------+------+------+-----+---------+----------------+
+| Field          | Type | Null | Key | Default | Extra          |
++----------------+------+------+-----+---------+----------------+
+| transaction_id | int  | NO   | PRI | NULL    | auto_increment |
+| book_id        | int  | NO   | MUL | NULL    |                |
+| user_id        | int  | NO   | MUL | NULL    |                |
+| issue_date     | date | NO   |     | NULL    |                |
+| due_date       | date | NO   |     | NULL    |                |
++----------------+------+------+-----+---------+----------------+
+5 rows in set (0.00 sec)
+
+mysql> insert into books values (12, 'Core Java An Integrated Approach', 'R. Nageswara Rao', false);
+Query OK, 1 row affected (0.02 sec)
+
+mysql> select * from users;
++---------+-----------+
+| user_id | user_name |
++---------+-----------+
+|     101 | Bhanu     |
+|     102 | Tej       |
+|     103 | Ashish    |
+|     104 | Krishna   |
++---------+-----------+
+4 rows in set (0.00 sec)
+
+mysql> select * from users;
++---------+-----------+
+| user_id | user_name |
++---------+-----------+
+|     101 | Bhanu     |
+|     102 | Tej       |
+|     103 | Ashish    |
+|     104 | Krishna   |
+|     105 | Eshwar    |
++---------+-----------+
+5 rows in set (0.00 sec)
+
+mysql> select * from books;
++---------+---------------------------------------------------+----------------------+--------+
+| book_id | book_title                                        | author               | issued |
++---------+---------------------------------------------------+----------------------+--------+
+|       1 | Database Management Systems                       | Raghu Ramakrishnan   |      0 |
+|       2 | Python Crash Course                               | Eric Matthes         |      0 |
+|       3 | Introduction To Algorithms                        | Thomas Cormen        |      0 |
+|       4 | Operating System Concepts                         | Abraham Silberschatz |      0 |
+|       5 | Computer Networks                                 | Andrew Tanenbaum     |      0 |
+|       6 | Artificial Intelligence A Modern Approach         | Stuart Russell       |      0 |
+|       7 | Deep Learning                                     | Ian Goodfellow       |      0 |
+|       8 | Clean Code                                        | Robert Martin        |      0 |
+|       9 | Java The Complete Reference                       | Herbert Schildt      |      0 |
+|      10 | Data Structures Using C                           | Reema Thareja        |      0 |
+|      11 | Python Programming Using Problem Solving Approach | Reema Thareja        |      1 |
+|      12 | Core Java An Integrated Approach                  | R. Nageswara Rao     |      0 |
+|      13 | Modern .NET Mastery                               | Gideon Beckner       |      0 |
++---------+---------------------------------------------------+----------------------+--------+
+13 rows in set (0.00 sec)
+
+mysql> select * from transactions;
++----------------+---------+---------+------------+------------+
+| transaction_id | book_id | user_id | issue_date | due_date   |
++----------------+---------+---------+------------+------------+
+|              1 |      11 |     101 | 2026-04-09 | 2026-04-23 |
++----------------+---------+---------+------------+------------+
+1 row in set (0.01 sec)
+
+mysql>

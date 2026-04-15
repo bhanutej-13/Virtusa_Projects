@@ -1,0 +1,89 @@
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+1. Add Book
+2. Register User
+3. Issue Book
+4. Return Book
+5. Search Book By Title
+6. Search Book By Author
+7. Exit
+Enter choice: 6
+Enter Author Keyword: reema
+10 | Data Structures Using C | Reema Thareja
+11 | Python Programming Using Problem Solving Approach | Reema Thareja
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+1. Add Book
+2. Register User
+3. Issue Book
+4. Return Book
+5. Search Book By Title
+6. Search Book By Author
+7. Exit
+Enter choice: 5
+Enter Title Keyword: python
+2 | Python Crash Course | Eric Matthes
+11 | Python Programming Using Problem Solving Approach | Reema Thareja
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+1. Add Book
+2. Register User
+3. Issue Book
+4. Return Book
+5. Search Book By Title
+6. Search Book By Author
+7. Exit
+Enter choice: 1
+Enter Book ID: 13
+Enter Book Title: Modern .NET Mastery
+Enter Author Name: Gideon Beckner
+Book added successfully.
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+1. Add Book
+2. Register User
+3. Issue Book
+4. Return Book
+5. Search Book By Title
+6. Search Book By Author
+7. Exit
+Enter choice: 5
+Enter Title Keyword: .net
+13 | Modern .NET Mastery | Gideon Beckner
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+1. Add Book
+2. Register User
+3. Issue Book
+4. Return Book
+5. Search Book By Title
+6. Search Book By Author
+7. Exit
+Enter choice: 2
+Enter User ID: 105
+Enter User Name: Eshwar
+User registered successfully.
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+1. Add Book
+2. Register User
+3. Issue Book
+4. Return Book
+5. Search Book By Title
+6. Search Book By Author
+7. Exit
+Enter choice: 3
+Enter Book ID: 11
+Enter User ID: 101
+Book issued successfully.
+
+===== LIBRARY MANAGEMENT SYSTEM =====
+1. Add Book
+2. Register User
+3. Issue Book
+4. Return Book
+5. Search Book By Title
+6. Search Book By Author
+7. Exit
+Enter choice: 7
+Exiting...

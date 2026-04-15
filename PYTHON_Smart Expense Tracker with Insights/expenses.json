@@ -1,0 +1,44 @@
+[
+    {
+        "date": "2026-04-03",
+        "category": "Food",
+        "amount": 100.0,
+        "description": "Chicken Fried Rice"
+    },
+    {
+        "date": "2026-04-03",
+        "category": "Education",
+        "amount": 460.0,
+        "description": "Core Java Book"
+    },
+    {
+        "date": "2026-04-04",
+        "category": "Transport",
+        "amount": 40.0,
+        "description": "Bus fare to college"
+    },
+    {
+        "date": "2026-04-04",
+        "category": "Food",
+        "amount": 60.0,
+        "description": "Evening snacks at canteen"
+    },
+    {
+        "date": "2026-04-05",
+        "category": "Utilities",
+        "amount": 199.0,
+        "description": "Mobile data recharge"
+    },
+    {
+        "date": "2026-04-05",
+        "category": "Sports",
+        "amount": 150.0,
+        "description": "Badminton court fee"
+    },
+    {
+        "date": "2026-04-06",
+        "category": "Shopping",
+        "amount": 500.0,
+        "description": "Black Shirt"
+    }
+]
